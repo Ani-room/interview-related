@@ -1,0 +1,128 @@
+/* --- MAIN CARD CONTAINER --- */
+.main-card {
+    background: radial-gradient(circle at top left, #5fbce8, #0b669f, #000200);
+    backdrop-filter: blur(12px);
+    border-radius: 24px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.main-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.5);
+}
+
+/* --- UPLOAD AREA --- */
+.upload-area {
+    border: 3px dashed rgba(36, 36, 185, 0.5);
+    border-radius: 16px;
+    padding: 3rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    background: rgba(36, 36, 185, 0.05);
+}
+.upload-area:hover {
+    background: rgba(36, 36, 185, 0.15);
+    border-color: #5fbce8;
+}
+
+/* --- FILE INFO BAR --- */
+.file-info {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(24, 5, 95, 0.75);
+    border-radius: 12px;
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+/* --- BUTTONS --- */
+.btn {
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: white;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.btn:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.5);
+}
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* --- HEADERS --- */
+h1#generator-title {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- QUESTION CARD --- */
+.question-card {
+    background: linear-gradient(to top left, rgba(17,24,39,0.85), rgba(31,41,55,0.9));
+    border-left: 4px solid #6366f1;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+.question-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* --- DIFFICULTY BADGES --- */
+.badge-easy {
+    background-color: rgba(34,197,94,0.2);
+    color: #22c55e;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+}
+.badge-medium {
+    background-color: rgba(234,179,8,0.2);
+    color: #eab308;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+}
+.badge-hard {
+    background-color: rgba(220,38,38,0.2);
+    color: #dc2626;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+    animation: fadeInUp 0.5s ease forwards;
+}

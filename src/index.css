@@ -1,0 +1,47 @@
+/* ---------------------------------------------------- */
+/* 1. TAILWIND DIRECTIVES (MUST BE AT THE VERY TOP)     */
+/* ---------------------------------------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------- */
+/* 2. GLOBAL & CUSTOM STYLES (Including your animation) */
+/* ---------------------------------------------------- */
+
+body {
+    /* Custom background from your original CSS, ensures it loads */
+    background: linear-gradient(135deg, #35ef3e 15%, #ce1ff1, #4351ba);
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #f1f5f9; /* Fallback text color */
+    font-family: 'Inter', sans-serif; /* Using a modern default font */
+}
+
+/* Keyframes for the floating shapes (Mandatory custom CSS for animation) */
+@keyframes float {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    33% {
+        transform: translate(50px, -50px) scale(1.1);
+    }
+    66% {
+        transform: translate(-30px, 30px) scale(0.9);
+    }
+}
+
+/* Base styles for the animated shapes, referenced in App.jsx */
+.bg-animation div {
+    opacity: 0.1;
+    animation: float 20s infinite ease-in-out;
+}
+
+/* Utility to ensure elements scale correctly */
+.animate-fadeIn {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
